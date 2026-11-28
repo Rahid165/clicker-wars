@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "*.lua": "luau"
+  },
+  "Lua.diagnostics.enable": false,
+  "Lua.IntelliSense.traceLocalSet": false,
+  "luau-lsp.platform.type": "roblox",
+  "luau-lsp.sourcemap.enabled": true,
+  "luau-lsp.sourcemap.autogenerate": true
+}
