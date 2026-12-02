@@ -6,5 +6,6 @@
   "Lua.IntelliSense.traceLocalSet": false,
   "luau-lsp.platform.type": "roblox",
   "luau-lsp.sourcemap.enabled": true,
-  "luau-lsp.sourcemap.autogenerate": true
+  "luau-lsp.sourcemap.autogenerate": true,
+  "luau-lsp.studioPlugin.enabled": true
 }
