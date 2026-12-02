@@ -12,9 +12,14 @@ local PlayerHotbars = {}
 function HotbarService.CreateHotbar(player)
 	if PlayerHotbars[player] then return end
 
+	local slots = {}
+	for i = 1, HotbarService.MAX_SLOTS do
+		slots[i] = false
+	end
+
 	PlayerHotbars[player] = {
-		Slots = { false, false, false, false, false },
-		EquippedSlot = false, -- false means empty-handed; 1-5 means that slot is held
+		Slots = slots,
+		EquippedSlot = 1,
 	}
 
 	HotbarService.SyncToClient(player)

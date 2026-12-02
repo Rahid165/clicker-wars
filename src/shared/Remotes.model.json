@@ -2,8 +2,6 @@
   "ClassName": "Folder",
   "Children": [
     { "Name": "HotbarUpdated", "ClassName": "RemoteEvent" },
-    { "Name": "GetHotbar", "ClassName": "RemoteEvent" },
-    { "Name": "HotbarUpdated", "ClassName": "RemoteEvent" },
     { "Name": "GetHotbar", "ClassName": "RemoteFunction" }
   ]
 }
